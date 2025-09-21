@@ -1,0 +1,7 @@
+# MakerTide
+
+MakerTide is a decentralized creative economy platform that revolutionizes how creators monetize their work through an innovative "Tidal Royalty" system. Unlike traditional platforms that impose large fees, MakerTide implements a dynamic revenue sharing model where creator earnings increase over time like compound interest, while supporters earn participation rewards for backing creators early.
+
+The platform leverages three core blockchain innovations: the Tidal Royalty smart contract that scales creator revenue from 70% to 95% based on engagement and community support, the IP Guardian protocol using content fingerprinting and blockchain timestamps for immutable creation proof, and the Community Stake mechanism enabling fractional creator investment through appreciating Creator Tokens. Advanced features include cross-chain compatibility, zero-knowledge proofs for privacy-preserving verification, AI-assisted pricing oracles, and automated anti-piracy tools that scan and protect content across web2 and web3 platforms.
+
+MakerTide transforms creative work from one-time transactions into a sustainable ecosystem where creators, supporters, and communities all benefit from long-term success. The platform is particularly valuable for digital artists, musicians, writers, and content creators seeking fair compensation, robust IP protection, and aligned community incentives that grow stronger over time.
